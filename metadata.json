@@ -1,0 +1,6 @@
+{
+  "name": "EntryDesk",
+  "description": "Event check-in kiosk and attendee roster app backed by Google Sheets with instant name search, one-click arrival timestamps, and live attendance counters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
